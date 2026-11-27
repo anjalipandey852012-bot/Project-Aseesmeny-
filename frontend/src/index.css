@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    background-color: #080812;
+    color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #080812;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Orbitron', sans-serif;
+  }
+}
+
+/* Custom Neon Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080812;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #9b5cff, #38d9ff);
+  border-radius: 9999px;
+}
+
+/* Utility classes for Cyber Glassmorphism & Glows */
+@layer components {
+  .glass-card {
+    background: linear-gradient(145deg, rgba(17, 17, 31, 0.85), rgba(17, 17, 31, 0.55));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(155, 92, 255, 0.2);
+  }
+
+  .glass-card-hover {
+    @apply glass-card transition-all duration-300;
+  }
+
+  .glass-card-hover:hover {
+    border-color: rgba(56, 217, 255, 0.5);
+    box-shadow: 0 0 28px rgba(155, 92, 255, 0.22), 0 0 16px rgba(56, 217, 255, 0.16);
+    transform: translateY(-4px);
+  }
+
+  .cyber-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(155, 92, 255, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(56, 217, 255, 0.08) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .neon-text-gradient {
+    background: linear-gradient(90deg, #ffffff 0%, #38d9ff 50%, #9b5cff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .btn-cyber-primary {
+    @apply relative inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-display font-bold text-sm tracking-wider uppercase text-white transition-all duration-300 overflow-hidden;
+    background: linear-gradient(135deg, #9b5cff 0%, #38d9ff 100%);
+    box-shadow: 0 0 22px rgba(155, 92, 255, 0.45);
+  }
+
+  .btn-cyber-primary:hover {
+    box-shadow: 0 0 32px rgba(56, 217, 255, 0.65), 0 0 18px rgba(155, 92, 255, 0.55);
+    transform: translateY(-2px);
+  }
+
+  .btn-cyber-primary:active {
+    transform: scale(0.98);
+  }
+
+  .btn-cyber-outline {
+    @apply relative inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-display font-semibold text-sm tracking-wider uppercase text-white transition-all duration-300;
+    background: rgba(17, 17, 31, 0.75);
+    border: 1px solid rgba(56, 217, 255, 0.45);
+    box-shadow: inset 0 0 14px rgba(56, 217, 255, 0.12);
+  }
+
+  .btn-cyber-outline:hover {
+    border-color: #38d9ff;
+    background: rgba(56, 217, 255, 0.12);
+    box-shadow: 0 0 24px rgba(56, 217, 255, 0.35);
+    transform: translateY(-2px);
+  }
+}

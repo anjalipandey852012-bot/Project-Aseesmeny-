@@ -102,18 +102,22 @@ app.use('/api/admin', adminRoutes);
 app.use(notFound);
 app.use(errorHandler);
 
+
 async function startServer() {
   try {
     await connectDB();
     await seedInitialData();
-    app.listen(PORT, '127.0.0.1', () => {
-      console.log(`[SERVER] ANJAVASH API listening on http://127.0.0.1:${PORT}`);
+
+    app.listen(PORT, '0.0.0.0', () => {
+      console.log(`[SERVER] ANJAVASH API listening on port ${PORT}`);
     });
+
   } catch (err) {
     console.error('[SERVER] Failed to start:', err);
     process.exit(1);
   }
 }
+
 
 if (process.env.NODE_ENV !== 'test') {
   startServer();

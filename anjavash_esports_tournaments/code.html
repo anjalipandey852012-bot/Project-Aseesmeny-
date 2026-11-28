@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#131319;color:#e4e1ea;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error-container": "#93000a", "on-surface": "#e4e1ea", "surface-container-high": "#2a2930", "on-primary-container": "#006970", "background": "#131319", "surface-variant": "#35343b", "primary-fixed-dim": "#00dbe9", "surface": "#131319", "outline": "#849495", "secondary-fixed": "#f0dbff", "inverse-primary": "#006970", "inverse-on-surface": "#303037", "on-error": "#690005", "on-primary-fixed-variant": "#004f54", "surface-container": "#1f1f25", "on-tertiary-fixed-variant": "#91002d", "tertiary-fixed": "#ffdadb", "on-surface-variant": "#b9cacb", "secondary-container": "#6f00be", "on-error-container": "#ffdad6", "secondary-fixed-dim": "#ddb7ff", "on-secondary-container": "#d6a9ff", "outline-variant": "#3b494b", "tertiary-container": "#ffcdd0", "surface-tint": "#00dbe9", "primary": "#dbfcff", "surface-dim": "#131319", "secondary": "#ddb7ff", "primary-container": "#00f0ff", "tertiary": "#fff3f3", "on-secondary-fixed": "#2c0051", "on-tertiary-fixed": "#40000f", "surface-bright": "#393840", "on-primary": "#00363a", "surface-container-low": "#1b1b21", "on-tertiary-container": "#be003d", "tertiary-fixed-dim": "#ffb2b8", "on-secondary-fixed-variant": "#6900b3", "surface-container-lowest": "#0e0e14", "primary-fixed": "#7df4ff", "error": "#ffb4ab", "on-secondary": "#490080", "on-primary-fixed": "#002022", "on-tertiary": "#67001d", "on-background": "#e4e1ea", "inverse-surface": "#e4e1ea", "surface-container-highest": "#35343b" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "margin-mobile": "1rem", "margin": "2.5rem", "gutter-mobile": "0.75rem" }, "fontFamily": { "label-md": ["JetBrains Mono"], "label-lg": ["JetBrains Mono"], "headline-lg-mobile": ["Space Grotesk"], "display-mobile": ["Space Grotesk"], "body-lg": ["Manrope"], "body-sm": ["Manrope"], "headline-sm": ["Space Grotesk"], "headline-lg": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "label-sm": ["JetBrains Mono"], "body-md": ["Manrope"], "display": ["Space Grotesk"] }, "fontSize": { "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}], "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "display-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}], "body-sm": ["13px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400"}], "headline-sm": ["20px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600"}], "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "headline-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "500"}], "body-md": ["15px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400"}], "display": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700"}] } } } }</script></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.6)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary-container transition-colors active:scale-95" onclick="document.getElementById('mobile-drawer').classList.toggle('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><img alt="ANJAVASH Esports Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCOVSCeP6ZoNDPB9lqvRc8AlwwuJBc6DD75KVaAwfkDpEwvW-ebW0-MIGorlFVl3X9HJ4LQRtRhd2TZ-BqkYplJLODKEN_nAy0G-UTsyZ20O2foAC6rt1sCD5kkg0sgFG-zMyCpe1LfmUYlTXi7rmwJy6dmbmgFLQxQUJ0aoVvAtSUtmk-sCybPRtZMAcLLgMDkS4Xj8IW2PAtGA_DHrFM7YpN8cWtgm2CWzn07QxtXAw"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-primary font-bold drop-shadow-[0_0_8px_rgba(0,240,255,0.7)]">ANJAVASH</span></div><div class="flex items-center gap-space-xs"><button class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary-container transition-colors active:scale-95" type="button"><span class="material-symbols-outlined">search</span></button><button class="relative w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary-container transition-colors active:scale-95" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error drop-shadow-[0_0_6px_#ff0055]"></span></button><a class="w-11 h-11 flex items-center justify-center p-1 rounded-full" data-path="profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary-container/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArDX6uWSYZ6Sf188y2wQUQYUuGbjxKtUGq-IqBKApjQfbtHWk0O_aAJgpzSVF4cUnIOObIb_rSEz3HI9KE1AFG3qNDldUq2hl8huiVrgBsxPc6WqaOjVyX7UAdf9d9m3RoOnMXCckehgGoVQRR6pGmYrnRiqarHLFFbCgbF2wGS3zM62r15txOTO162wdB1QoUMs2m-tBcmIZYgRF6dJUyv9TW0jrNTym6TMBm9rDU"/></a></div></div></header><div class="fixed inset-y-0 left-0 w-72 z-50 bg-surface-container-low/95 backdrop-blur-2xl transform -translate-x-full transition-transform duration-300 ease-in-out flex flex-col pt-safe pb-safe shadow-[8px_0_32px_rgba(0,0,0,0.8)]" id="mobile-drawer"><div class="h-16 px-margin-mobile flex items-center justify-between"><span class="font-headline-sm text-headline-sm text-primary-container uppercase font-bold tracking-wider">System Menu</span><button class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary-container" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><div class="flex-1 px-space-md py-space-sm flex flex-col gap-space-xs overflow-y-auto"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface hover:bg-surface-variant hover:text-primary-container transition-all" data-path="about-us" href="#"><span class="material-symbols-outlined">info</span><span class="font-label-lg text-label-lg uppercase tracking-wider">About Us</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface hover:bg-surface-variant hover:text-primary-container transition-all" data-path="login-and-sign-up" href="#"><span class="material-symbols-outlined">login</span><span class="font-label-lg text-label-lg uppercase tracking-wider">Login / Sign Up</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface hover:bg-surface-variant hover:text-primary-container transition-all" data-path="settings" href="#"><span class="material-symbols-outlined">settings</span><span class="font-label-lg text-label-lg uppercase tracking-wider">Settings</span></a></div></div><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile gap-space-lg">
+<!-- Status & Phase Subheader Filter -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container">Live Telemetry Synchronized</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SERVERS: US-EAST // TIER 1</span>
+</div>
+<!-- Scrollable Filter Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-space-xs -mx-margin-mobile px-margin-mobile" id="arena-tabs">
+<button class="tab-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-md shadow-primary-container/20 active:scale-95 transition-all" type="button">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse shadow-[0_0_8px_#ff0055]"></span>
+<span>LIVE NOW (3)</span>
+</button>
+<button class="tab-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap hover:bg-surface-variant hover:text-on-surface active:scale-95 transition-all" type="button">
+<span>UPCOMING (12)</span>
+</button>
+<button class="tab-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap hover:bg-surface-variant hover:text-on-surface active:scale-95 transition-all" type="button">
+<span>COMPLETED</span>
+</button>
+<button class="tab-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap hover:bg-surface-variant hover:text-on-surface active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>MY REGISTRATIONS</span>
+</button>
+</div>
+</div>
+<!-- Live Spotlight Arena Feature Card -->
+<section class="flex flex-col rounded-xl bg-surface-container-low overflow-hidden shadow-xl shadow-black/80 relative">
+<!-- Visual Backplate with Scrim -->
+<div class="relative w-full h-52 bg-cover bg-center overflow-hidden" data-alt="Cyberpunk esports championship stage with screaming crowds, glowing electric cyan and magenta stage lights, massive holographic scoreboards, futuristic tournament pod arenas, atmospheric stadium fog, high-tech cinematic photography" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDtWd89e-LPfJDFdHSbwKGt9foNxeLoaxPi5reIprK455a_KoNJS1baFoSeey4O7ykboGeVFPjZIWjz7E0yX5OnNlutJSnRj1qa9VytAJYgVEnosFpl-wlE9gxcDJAbF7Pet8qSd3LyTr8korJuuupynQ_Lj35JJhYGcKZ0Yc0ucePaQE8Qc3EQ0v_iw1OKMfsS6dUOj72uHMsY05n_SyhG59NjbYFxZhga2Qb5fv1')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/60 to-surface-container-lowest/40"></div>
+<!-- Top Tag Overlay -->
+<div class="absolute top-3 left-3 right-3 flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-error-container/90 text-on-error-container shadow-md">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span class="font-label-sm text-label-sm font-bold tracking-widest text-on-error-container uppercase">LIVE FINALS</span>
+</div>
+<div class="flex items-center gap-1 px-space-sm py-1 rounded-full bg-surface-container-lowest/80 text-primary backdrop-blur-md">
+<span class="material-symbols-outlined text-[14px]">visibility</span>
+<span class="font-label-sm text-label-sm">48.2K VIEWERS</span>
+</div>
+</div>
+<!-- Title & Grand Pool -->
+<div class="absolute bottom-3 left-3 right-3 flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">CHAMPIONSHIP CIRCUIT</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold uppercase tracking-tight leading-none drop-shadow-md">
+          GLOBAL MASTERS: S4
+        </h2>
+</div>
+</div>
+<!-- Matchup Matrix Details -->
+<div class="p-space-md flex flex-col gap-space-md">
+<!-- Teams Score Telemetry Strip -->
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container">
+<!-- Team 1 -->
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-primary-container text-[24px]">bolt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">NEXUS</span>
+<span class="font-label-sm text-label-sm text-primary-container">#1 SEED</span>
+</div>
+</div>
+<!-- Scoreboard Center -->
+<div class="flex flex-col items-center justify-center px-space-md py-0.5 rounded bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-space-xs font-display-mobile text-display-mobile leading-none font-bold">
+<span class="text-primary-container">2</span>
+<span class="text-outline-variant text-[20px] font-normal">:</span>
+<span class="text-secondary">1</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">MAP 4 // DECIDER</span>
+</div>
+<!-- Team 2 -->
+<div class="flex items-center gap-space-sm justify-end min-w-0 text-right">
+<div class="flex flex-col min-w-0 items-end">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface truncate">CYBER VALK</span>
+<span class="font-label-sm text-label-sm text-secondary">CHALLENGER</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-secondary text-[24px]">token</span>
+</div>
+</div>
+</div>
+<!-- Prize Pool Telemetry Banner -->
+<div class="flex items-center justify-between px-space-md py-space-sm rounded-lg bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-high shadow-inner">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container">monetization_on</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Grand Prize Pool</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary-container drop-shadow-[0_0_8px_rgba(0,240,255,0.5)]">
+          $100,000 USD
+        </span>
+</div>
+<!-- Action Button Grid -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<button class="flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold uppercase tracking-wider shadow-lg shadow-primary-container/20 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">live_tv</span>
+<span>Watch Stream</span>
+</button>
+<button class="flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md font-bold uppercase tracking-wider hover:bg-surface-variant active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">account_tree</span>
+<span>Match Details</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Upcoming Tournaments Header -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">calendar_month</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface uppercase tracking-wide">Upcoming Tournaments</h3>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase">View All (12)</span>
+</div>
+<!-- Tournament Card 1: VALORANT APEX ROYALE -->
+<article class="flex flex-col rounded-xl bg-surface-container-low overflow-hidden shadow-lg hover:shadow-primary-container/10 transition-shadow">
+<div class="relative w-full h-36 bg-cover bg-center" data-alt="Tactical first person shooter tournament visual, hyper-futuristic agents standing in smoke with glowing neon weapon skins, high contrast dark blue and electric cyan esports arena backdrop" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAmskoRDms5U-f8OKYvZzd2HcAhk-G_OAc5ENm2OovHuula53vorN7katS1BMEhiz0YBXzr70cPdY5TT4H7MfzGvsqx1QqZ9sxsvMrhQLrBYZ4Kbqq1uwKhJVUjkS_rJJQdTVPTSjJ2Q07_rl_Z5v8z0FQg7SA2MmWnUrCQoD696AisHKoYkvipnQ0cmAZO83OLUZ7UWIeo_evuW0i3VVKxgIAztbLNTGr1tSOM2FHv')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/40 to-transparent"></div>
+<!-- Entry Fee & Mode Pill -->
+<div class="absolute top-3 left-3 flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold uppercase">FREE ENTRY</span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant font-label-sm text-label-sm uppercase backdrop-blur-md">5v5 DOUBLE ELIM</span>
+</div>
+<!-- Realtime Ticking Countdown Pill -->
+<div class="absolute top-3 right-3 px-space-sm py-0.5 rounded-full bg-surface-container-lowest/90 text-primary font-label-sm text-label-sm backdrop-blur-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+<span class="countdown-clock" data-seconds="375540">04D : 08H : 19M</span>
+</div>
+<div class="absolute bottom-2 left-3 right-3">
+<h4 class="font-headline-md text-headline-md text-on-surface font-bold uppercase leading-tight truncate">
+          VALORANT APEX ROYALE
+        </h4>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-md">
+<!-- Meta Telemetry Grid -->
+<div class="grid grid-cols-2 gap-space-sm text-on-surface-variant">
+<div class="flex flex-col p-space-xs rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-outline uppercase">Starts On</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">NOV 28, 2025</span>
+</div>
+<div class="flex flex-col p-space-xs rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-outline uppercase">Total Prize</span>
+<span class="font-label-md text-label-md text-primary font-bold">$25,000 USD</span>
+</div>
+</div>
+<!-- Registration Progress Telemetry -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant uppercase">Team Slots</span>
+<span class="text-primary-container font-bold">60 / 64 FILLED (4 LEFT)</span>
+</div>
+<!-- Progress Bar Meter -->
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 93.75%;"></div>
+</div>
+</div>
+<!-- CTA Register Button with Pulse Micro-interaction -->
+<button class="w-full py-space-sm rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold uppercase tracking-wider flex items-center justify-center gap-space-xs shadow-md shadow-primary-container/20 hover:brightness-110 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+<span>Register Team</span>
+</button>
+</div>
+</article>
+<!-- Tournament Card 2: NEON SPEEDWAY GRAND PRIX -->
+<article class="flex flex-col rounded-xl bg-surface-container-low overflow-hidden shadow-lg">
+<div class="relative w-full h-36 bg-cover bg-center" data-alt="Hyper-velocity cyberpunk anti-gravity racing vehicles drifting through illuminated neon city track at night, violet and ultra-cyan light trails, dramatic motion blur, high-tech esports broadcast visual" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1_fqxPTSD2PU-sxKi7nWgPPHaxgeREyJhGXohd2TaBDzSIC25cHhD7XKuhtkC0SwbwZNSZ_-F-zH8vk_MITo-yn-k3uUYEM75wiL5n_5iAN9dI-GoY_1kAFyFhqvh410WHM_mOKGVPZnu4_l3GSTRRdxwospk75irkGV6lPsoUr1sXaXu9u0tqvjKM3FrldWIt3_U4cVYWydOeJtdvrQb_RM8NUNaAiYipHRcs_Tf')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/40 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold uppercase">SOLO / 1v1</span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant font-label-sm text-label-sm uppercase backdrop-blur-md">TIME ATTACK</span>
+</div>
+<div class="absolute top-3 right-3 px-space-sm py-0.5 rounded-full bg-surface-container-lowest/90 text-secondary font-label-sm text-label-sm backdrop-blur-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">sports_motorsports</span>
+<span>OPEN BRACKET</span>
+</div>
+<div class="absolute bottom-2 left-3 right-3">
+<h4 class="font-headline-md text-headline-md text-on-surface font-bold uppercase leading-tight truncate">
+          NEON SPEEDWAY GP
+        </h4>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-md">
+<div class="grid grid-cols-2 gap-space-sm text-on-surface-variant">
+<div class="flex flex-col p-space-xs rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-outline uppercase">Starts On</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">DEC 02, 2025</span>
+</div>
+<div class="flex flex-col p-space-xs rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-outline uppercase">Total Prize</span>
+<span class="font-label-md text-label-md text-secondary font-bold">$15,000 USD</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant uppercase">Racer Capacity</span>
+<span class="text-secondary font-bold">180 / 256 FILLED</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 70.3%;"></div>
+</div>
+</div>
+<button class="w-full py-space-sm rounded-lg bg-surface-container-highest text-on-surface hover:text-secondary font-label-lg text-label-lg font-bold uppercase tracking-wider flex items-center justify-center gap-space-xs active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">flag</span>
+<span>Register Now</span>
+</button>
+</div>
+</article>
+<!-- Tournament Card 3: CYBER WARFARE TACTICAL CUP -->
+<article class="flex flex-col rounded-xl bg-surface-container-low overflow-hidden shadow-lg opacity-95">
+<div class="relative w-full h-36 bg-cover bg-center" data-alt="High stakes tactical armored cyborg operators breaching digital server vault, ambient dark red emergency flares, volumetric shadows, gritty cinematic military sci-fi esports artwork" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbBiztRx58TXTlp2KgzS6m5FWMkQartvtCGiymzcuC5EbhBqBxDm442huIGQB6pY4ksJx3AmLAghoEp81gXYHXbKEZ4XQji_uObAwCmDT9p9n9bDRvp1xzZ3oipG3QZO0X1xbUp0Z9ztY9lXfrn2REFE2SV-NipFWeRlzFNFsEWeaeXaTA1Vac_dX_DC2EhFrh2xMjpe0l7QQPeZT_Te7Xx9Zv60fsFoGkHFNR_cB6')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/40 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-bold uppercase">SQUADS 4v4</span>
+<span class="px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold uppercase">MAX CAPACITY</span>
+</div>
+<div class="absolute top-3 right-3 px-space-sm py-0.5 rounded-full bg-surface-container-lowest/90 text-error font-label-sm text-label-sm backdrop-blur-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>BRACKET LOCKED</span>
+</div>
+<div class="absolute bottom-2 left-3 right-3">
+<h4 class="font-headline-md text-headline-md text-on-surface font-bold uppercase leading-tight truncate">
+          CYBER WARFARE CUP
+        </h4>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-md">
+<div class="grid grid-cols-2 gap-space-sm text-on-surface-variant">
+<div class="flex flex-col p-space-xs rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-outline uppercase">Starts On</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">DEC 05, 2025</span>
+</div>
+<div class="flex flex-col p-space-xs rounded bg-surface-container">
+<span class="font-label-sm text-label-sm text-outline uppercase">Total Prize</span>
+<span class="font-label-md text-label-md text-primary font-bold">$50,000 USD</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant uppercase">Roster Status</span>
+<span class="text-error font-bold">32 / 32 FULL (WAITLIST OPEN)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+<button class="w-full py-space-sm rounded-lg bg-surface-container-highest text-error font-label-lg text-label-lg font-bold uppercase tracking-wider flex items-center justify-center gap-space-xs active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">notification_add</span>
+<span>Join Waitlist Queue</span>
+</button>
+</div>
+</article>
+<!-- Platform Guarantees & Features 2x2 Bento Module -->
+<section class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">verified_user</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface uppercase tracking-wide">ANJAVASH Standard</h3>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Feature 1 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">security</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface uppercase pt-1">Kernel Anti-Cheat</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">AI-driven heuristic detection guaranteeing pure competitive integrity.</p>
+</div>
+<!-- Feature 2 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">currency_exchange</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface uppercase pt-1">Instant Payouts</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Autonomous escrow with automated Fiat &amp; Web3 crypto prize settlements.</p>
+</div>
+<!-- Feature 3 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">sync_alt</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface uppercase pt-1">Bracket Auto-Sync</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Direct game API integration for instant seed advancement &amp; stats.</p>
+</div>
+<!-- Feature 4 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[20px]">podcasts</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface uppercase pt-1">Broadcast Studio</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Automated clean spectator feeds for Twitch &amp; YouTube caster hubs.</p>
+</div>
+</div>
+</section>
+<!-- Creator / Scrim Host CTA Banner -->
+<section class="relative rounded-xl p-space-lg bg-surface-container-low overflow-hidden shadow-xl">
+<!-- Ambient Neon Edge Glow Gradient -->
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container/10 via-secondary/10 to-primary-container/10 pointer-events-none"></div>
+<div class="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-primary-container/15 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-surface-container-high w-fit text-primary-container">
+<span class="material-symbols-outlined text-[14px]">military_tech</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Tournament Director Tools</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface uppercase leading-tight">
+        Host Your Own Scrim or Cup
+      </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Empower your gaming clan, collegiate league, or streaming community with official ANJAVASH matchmaking brackets, live rulesets, and automated prize pools.
+      </p>
+<div class="pt-space-xs">
+<button class="w-full py-space-sm px-space-md rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold uppercase tracking-wider flex items-center justify-center gap-space-xs shadow-lg shadow-primary-container/20 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Create Custom Tournament</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple interactive tab toggle state
+  const tabButtons = document.querySelectorAll('#arena-tabs .tab-btn');
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary', 'shadow-md', 'shadow-primary-container/20');
+        b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      });
+      btn.classList.add('bg-primary', 'text-on-primary', 'shadow-md', 'shadow-primary-container/20');
+      btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_-4px_28px_rgba(0,0,0,0.7)]" data-active-classes="text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.7)]"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-[20px]">sports_esports</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="games" href="#"><span class="material-symbols-outlined text-[20px]">stadia_controller</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Games</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[52px] h-12 transition-all text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.7)]" data-path="tournaments" href="#"><span class="material-symbols-outlined text-[20px]">emoji_events</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Arena</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="leaderboard" href="#"><span class="material-symbols-outlined text-[20px]">leaderboard</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Ranks</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">forum</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Social</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="profile" href="#"><span class="material-symbols-outlined text-[20px]">shield_person</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Profile</span></a></div></nav></body></html>

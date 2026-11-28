@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#131319;color:#e4e1ea;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error-container": "#93000a", "on-surface": "#e4e1ea", "surface-container-high": "#2a2930", "on-primary-container": "#006970", "background": "#131319", "surface-variant": "#35343b", "primary-fixed-dim": "#00dbe9", "surface": "#131319", "outline": "#849495", "secondary-fixed": "#f0dbff", "inverse-primary": "#006970", "inverse-on-surface": "#303037", "on-error": "#690005", "on-primary-fixed-variant": "#004f54", "surface-container": "#1f1f25", "on-tertiary-fixed-variant": "#91002d", "tertiary-fixed": "#ffdadb", "on-surface-variant": "#b9cacb", "secondary-container": "#6f00be", "on-error-container": "#ffdad6", "secondary-fixed-dim": "#ddb7ff", "on-secondary-container": "#d6a9ff", "outline-variant": "#3b494b", "tertiary-container": "#ffcdd0", "surface-tint": "#00dbe9", "primary": "#dbfcff", "surface-dim": "#131319", "secondary": "#ddb7ff", "primary-container": "#00f0ff", "tertiary": "#fff3f3", "on-secondary-fixed": "#2c0051", "on-tertiary-fixed": "#40000f", "surface-bright": "#393840", "on-primary": "#00363a", "surface-container-low": "#1b1b21", "on-tertiary-container": "#be003d", "tertiary-fixed-dim": "#ffb2b8", "on-secondary-fixed-variant": "#6900b3", "surface-container-lowest": "#0e0e14", "primary-fixed": "#7df4ff", "error": "#ffb4ab", "on-secondary": "#490080", "on-primary-fixed": "#002022", "on-tertiary": "#67001d", "on-background": "#e4e1ea", "inverse-surface": "#e4e1ea", "surface-container-highest": "#35343b" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "margin-mobile": "1rem", "margin": "2.5rem", "gutter-mobile": "0.75rem" }, "fontFamily": { "label-md": ["JetBrains Mono"], "label-lg": ["JetBrains Mono"], "headline-lg-mobile": ["Space Grotesk"], "display-mobile": ["Space Grotesk"], "body-lg": ["Manrope"], "body-sm": ["Manrope"], "headline-sm": ["Space Grotesk"], "headline-lg": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "label-sm": ["JetBrains Mono"], "body-md": ["Manrope"], "display": ["Space Grotesk"] }, "fontSize": { "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}], "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "display-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}], "body-sm": ["13px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400"}], "headline-sm": ["20px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600"}], "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "headline-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "500"}], "body-md": ["15px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400"}], "display": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700"}] } } } }</script></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.6)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary-container transition-colors active:scale-95" onclick="document.getElementById('mobile-drawer').classList.toggle('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><img alt="ANJAVASH Esports Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCOVSCeP6ZoNDPB9lqvRc8AlwwuJBc6DD75KVaAwfkDpEwvW-ebW0-MIGorlFVl3X9HJ4LQRtRhd2TZ-BqkYplJLODKEN_nAy0G-UTsyZ20O2foAC6rt1sCD5kkg0sgFG-zMyCpe1LfmUYlTXi7rmwJy6dmbmgFLQxQUJ0aoVvAtSUtmk-sCybPRtZMAcLLgMDkS4Xj8IW2PAtGA_DHrFM7YpN8cWtgm2CWzn07QxtXAw"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-primary font-bold drop-shadow-[0_0_8px_rgba(0,240,255,0.7)]">ANJAVASH</span></div><div class="flex items-center gap-space-xs"><button class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary-container transition-colors active:scale-95" type="button"><span class="material-symbols-outlined">search</span></button><button class="relative w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary-container transition-colors active:scale-95" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error drop-shadow-[0_0_6px_#ff0055]"></span></button><a class="w-11 h-11 flex items-center justify-center p-1 rounded-full" data-path="profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary-container/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArDX6uWSYZ6Sf188y2wQUQYUuGbjxKtUGq-IqBKApjQfbtHWk0O_aAJgpzSVF4cUnIOObIb_rSEz3HI9KE1AFG3qNDldUq2hl8huiVrgBsxPc6WqaOjVyX7UAdf9d9m3RoOnMXCckehgGoVQRR6pGmYrnRiqarHLFFbCgbF2wGS3zM62r15txOTO162wdB1QoUMs2m-tBcmIZYgRF6dJUyv9TW0jrNTym6TMBm9rDU"/></a></div></div></header><div class="fixed inset-y-0 left-0 w-72 z-50 bg-surface-container-low/95 backdrop-blur-2xl transform -translate-x-full transition-transform duration-300 ease-in-out flex flex-col pt-safe pb-safe shadow-[8px_0_32px_rgba(0,0,0,0.8)]" id="mobile-drawer"><div class="h-16 px-margin-mobile flex items-center justify-between"><span class="font-headline-sm text-headline-sm text-primary-container uppercase font-bold tracking-wider">System Menu</span><button class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary-container" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><div class="flex-1 px-space-md py-space-sm flex flex-col gap-space-xs overflow-y-auto"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface hover:bg-surface-variant hover:text-primary-container transition-all" data-path="about-us" href="#"><span class="material-symbols-outlined">info</span><span class="font-label-lg text-label-lg uppercase tracking-wider">About Us</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface hover:bg-surface-variant hover:text-primary-container transition-all" data-path="login-and-sign-up" href="#"><span class="material-symbols-outlined">login</span><span class="font-label-lg text-label-lg uppercase tracking-wider">Login / Sign Up</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface hover:bg-surface-variant hover:text-primary-container transition-all" data-path="settings" href="#"><span class="material-symbols-outlined">settings</span><span class="font-label-lg text-label-lg uppercase tracking-wider">Settings</span></a></div></div><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile gap-space-md pb-6">
+<!-- Seasonal Countdown Alert / Rewards Ticker -->
+<div class="w-full relative overflow-hidden rounded-xl bg-surface-container-high p-space-md shadow-lg">
+<div class="absolute -right-10 -bottom-10 w-32 h-32 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between gap-space-sm relative z-10">
+<div class="flex items-center gap-space-xs text-primary-container">
+<span class="material-symbols-outlined text-[18px] animate-pulse">timer</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Season 4 Final Sprint</span>
+</div>
+<span class="bg-surface-container-lowest text-primary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full">
+        06D : 14H : 22M
+      </span>
+</div>
+<div class="mt-2 text-on-surface font-body-sm text-body-sm relative z-10">
+      Top 100 combatants unlock the exclusive <span class="text-primary font-semibold">Neon Reaver Skin Line</span> and a share of the <span class="text-secondary font-semibold">$10,000 Arena Vault</span>.
+    </div>
+<div class="mt-3 w-full bg-surface-container-lowest rounded-full h-1.5 overflow-hidden">
+<div class="bg-gradient-to-r from-primary-fixed-dim via-primary-container to-secondary-container h-full w-[78%] rounded-full shadow-[0_0_8px_rgba(0,240,255,0.7)]"></div>
+</div>
+</div>
+<!-- Telemetry Filter Hub -->
+<div class="flex flex-col gap-space-sm">
+<!-- Category Selector -->
+<div class="grid grid-cols-3 bg-surface-container-lowest p-1 rounded-xl shadow-inner text-center">
+<button class="py-1.5 rounded-lg bg-surface-container text-primary-container font-label-sm text-label-sm uppercase tracking-wider shadow-sm transition-all" type="button">
+        Solo
+      </button>
+<button class="py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all" type="button">
+        Clans
+      </button>
+<button class="py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all" type="button">
+        Streamer Cup
+      </button>
+</div>
+<!-- Dropdown & Timeframe Segment -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5">
+<!-- Game Dropdown Trigger -->
+<div class="relative shrink-0">
+<button class="flex items-center gap-1.5 bg-surface-container-high px-3 py-1.5 rounded-full text-on-surface font-label-sm text-label-sm uppercase tracking-wider active:scale-95 transition-transform" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container shadow-[0_0_6px_#00f0ff]"></span>
+<span>Vortex: Apex</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</button>
+</div>
+<!-- Timeframe Pills -->
+<button class="shrink-0 bg-primary-container text-on-primary font-label-sm text-label-sm px-3 py-1.5 rounded-full font-bold uppercase tracking-wider shadow-[0_0_12px_rgba(0,240,255,0.35)]" type="button">
+        Season 4
+      </button>
+<button class="shrink-0 bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-full uppercase tracking-wider" type="button">
+        Weekly Blitz
+      </button>
+<button class="shrink-0 bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-full uppercase tracking-wider" type="button">
+        This Month
+      </button>
+<button class="shrink-0 bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-full uppercase tracking-wider" type="button">
+        All Time
+      </button>
+</div>
+</div>
+<!-- Olympic-Style Cyber Podium (Top 3) -->
+<div class="w-full relative pt-8 pb-4 bg-surface-container-lowest rounded-xl overflow-hidden shadow-2xl">
+<div class="absolute inset-0 bg-gradient-to-b from-surface-container-high/40 via-transparent to-surface-container-lowest pointer-events-none"></div>
+<div class="grid grid-cols-3 items-end gap-2 px-2 relative z-10">
+<!-- Rank 2: Silver (VALKYRIE_X) -->
+<div class="flex flex-col items-center text-center">
+<div class="relative mb-2">
+<div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-tr from-on-surface to-surface-tint shadow-[0_0_12px_rgba(255,255,255,0.4)]">
+<img class="w-full h-full object-cover rounded-full" data-alt="Cyberpunk female esports champion portrait, platinum white hair with cybernetic eye implant, cold steely gaze, ionized silver lighting background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoFncFHcpfpSQzMXfHoFPNiNDTKdzs2er5A3KT5ELFIV5s1T1tXBmO1EswhPDuvLJPn7xzZEmG4SkjJl25JX0yCxD7vCnp3VXyQzgCR8yDKgZGd5W4G_Pf_IHyArwgrFgjIrUZLvQKZilkSnZE_6E0zPCat5XCmG19RRWrMbN2JvkgcLoWdO_9WHBPIPfaSAviWxZmc9JyK1Bn47osaLaCAC-4hu4V55QhgnqX1c_S"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-surface-container-highest text-on-surface w-5 h-5 rounded-full flex items-center justify-center font-label-sm text-label-sm font-bold shadow-md">
+            2
+          </div>
+</div>
+<span class="font-headline-sm text-[13px] font-bold text-on-surface truncate w-full">VALKYRIE_X</span>
+<span class="font-label-sm text-[9px] text-secondary tracking-widest">[VOID]</span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim font-bold mt-1">44,120</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">94.1% WR</span>
+<!-- Podium Pedestal 2 -->
+<div class="w-full h-20 mt-2 bg-gradient-to-t from-surface-container-high to-surface-container rounded-t-lg flex flex-col justify-start pt-2 items-center shadow-lg">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">military_tech</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant font-bold">SILVER</span>
+</div>
+</div>
+<!-- Rank 1: Gold Champion (KRONOS_99) -->
+<div class="flex flex-col items-center text-center -translate-y-2">
+<div class="relative mb-2">
+<!-- Cyber Gold Crown -->
+<div class="absolute -top-5 left-1/2 -translate-x-1/2 flex items-center justify-center text-tertiary-fixed drop-shadow-[0_0_8px_rgba(255,218,219,0.8)]">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="w-18 h-18 rounded-full p-1 bg-gradient-to-tr from-primary-container via-secondary to-primary shadow-[0_0_20px_rgba(0,240,255,0.6)]">
+<img class="w-16 h-16 object-cover rounded-full" data-alt="Top-ranked esports champion gamer portrait, futuristic holographic visor glowing gold and cyan, elite athletic jersey, dramatic arena smoke and neon rim light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa9Sghr8zuGEQRe7BxhJ9VqTcDOV4uHbFlYMiChwTgMywDKARd4dcbojX1AEortrTL_282SgdbSogmmSzGNXHMCKYjz5sOEwi1daf1XJVuFyUrTrb1Al1-m9qlyyTnor3ePJSdoeRhUqxxWfb3BROpW-6aA7yrAAc6u47ZPfRcsqpEjOGbhTaku7Hh6Rg8eg0Wkx0n0rl1B_VMzSV6yZSX6JQgnzm25eu7UPtWD5Bs"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary-container text-on-primary-container w-6 h-6 rounded-full flex items-center justify-center font-label-md text-label-md font-bold shadow-lg">
+            1
+          </div>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary truncate w-full drop-shadow-[0_0_6px_rgba(0,240,255,0.4)]">KRONOS_99</span>
+<span class="font-label-sm text-[10px] text-primary-fixed tracking-widest">[NEXUS]</span>
+<span class="font-label-md text-label-md text-primary font-bold mt-1">48,250 PTS</span>
+<span class="font-label-sm text-label-sm text-primary-container font-semibold">98.4% WR</span>
+<!-- Podium Pedestal 1 -->
+<div class="w-full h-28 mt-2 bg-gradient-to-t from-primary-container/20 via-surface-container to-surface-container-high rounded-t-lg flex flex-col justify-start pt-2 items-center shadow-xl">
+<span class="material-symbols-outlined text-primary-container text-[24px]">emoji_events</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">CHAMPION</span>
+</div>
+</div>
+<!-- Rank 3: Bronze (NEO_GHOST) -->
+<div class="flex flex-col items-center text-center">
+<div class="relative mb-2">
+<div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-tr from-on-tertiary-container to-primary-fixed shadow-[0_0_12px_rgba(190,0,61,0.4)]">
+<img class="w-full h-full object-cover rounded-full" data-alt="Tactical esports pro player portrait, cybernetic skull mask with glowing cyan optics, dark synthwave hoodie, ambient rim reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDglx3sKwhh94w4yRVUXnhlIv-3Dj_BIafEm4_CMmB4_gVe4Br_1Po_s9J0dk0EAg4ByJR9H2aCQo7jh__-Wdmz6KNSLDyxSO_vbGlf_QZpoQxKXxYyrTi3ysY7NAG4B92zKEtH1ofx0Oo_zTWFlUkmNJe47LSZxnym0TdY-SeS71Qyh0V6OalFtjI8I4rNDum9CZGTTRnKJs08GghIl1N6iqKdQPVrFdUvw0twce3v"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-surface-container-highest text-on-surface w-5 h-5 rounded-full flex items-center justify-center font-label-sm text-label-sm font-bold shadow-md">
+            3
+          </div>
+</div>
+<span class="font-headline-sm text-[13px] font-bold text-on-surface truncate w-full">NEO_GHOST</span>
+<span class="font-label-sm text-[9px] text-tertiary-fixed-dim tracking-widest">[AURA]</span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim font-bold mt-1">41,890</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">91.8% WR</span>
+<!-- Podium Pedestal 3 -->
+<div class="w-full h-16 mt-2 bg-gradient-to-t from-surface-container-high to-surface-container rounded-t-lg flex flex-col justify-start pt-2 items-center shadow-lg">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">military_tech</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant font-bold">BRONZE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pinned User Telemetry Pod -->
+<div class="w-full bg-surface-container-high rounded-xl p-space-md relative overflow-hidden shadow-xl">
+<div class="absolute -left-6 top-0 bottom-0 w-2 bg-primary-container shadow-[0_0_12px_#00f0ff]"></div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative shrink-0">
+<img alt="User Avatar" class="w-12 h-12 rounded-full object-cover shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArDX6uWSYZ6Sf188y2wQUQYUuGbjxKtUGq-IqBKApjQfbtHWk0O_aAJgpzSVF4cUnIOObIb_rSEz3HI9KE1AFG3qNDldUq2hl8huiVrgBsxPc6WqaOjVyX7UAdf9d9m3RoOnMXCckehgGoVQRR6pGmYrnRiqarHLFFbCgbF2wGS3zM62r15txOTO162wdB1QoUMs2m-tBcmIZYgRF6dJUyv9TW0jrNTym6TMBm9rDU"/>
+<span class="absolute -bottom-1 -right-1 bg-surface-container-lowest text-primary font-label-sm text-[10px] font-bold px-1 rounded-sm">
+            #42
+          </span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[15px] font-bold text-on-surface truncate">CYBER_VIXEN</span>
+<span class="bg-secondary-container/50 text-secondary-fixed text-[9px] font-label-sm px-1.5 py-0.2 rounded uppercase">Top 2%</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">18,450 PTS • Diamond II</span>
+</div>
+</div>
+<div class="text-right shrink-0 flex flex-col items-end">
+<span class="text-primary-fixed-dim font-label-sm text-label-sm font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> +320
+        </span>
+<span class="font-label-sm text-[10px] text-on-surface-variant mt-0.5">120 pts to Diamond I</span>
+</div>
+</div>
+<!-- Tier Milestone Gap Bar -->
+<div class="mt-3 flex items-center justify-between gap-2">
+<div class="w-full bg-surface-container-lowest h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full w-[88%] rounded-full shadow-[0_0_6px_#00f0ff]"></div>
+</div>
+<span class="font-label-sm text-[10px] text-primary whitespace-nowrap">88%</span>
+</div>
+</div>
+<!-- Detailed Rankings Header -->
+<div class="flex items-center justify-between px-1 pt-2">
+<span class="font-headline-sm text-headline-sm text-on-surface uppercase tracking-wide">Arena Ladder</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Showing #4 - #12</span>
+</div>
+<!-- Detailed Rankings List -->
+<div class="flex flex-col gap-space-xs">
+<!-- Card #4: Grandmaster (TITAN_SLAYER) -->
+<div class="w-full bg-surface-container rounded-xl p-space-sm flex items-center justify-between gap-space-sm shadow-md transition-all active:bg-surface-container-high">
+<div class="flex items-center gap- space-sm min-w-0">
+<!-- Rank + Trend -->
+<div class="flex flex-col items-center justify-center w-8 shrink-0">
+<span class="font-headline-sm text-[16px] font-bold text-on-surface">#4</span>
+<span class="font-label-sm text-[10px] text-primary flex items-center">
+            ▲ 2
+          </span>
+</div>
+<!-- Avatar & Info -->
+<div class="relative shrink-0">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Tactical esports pro player portrait, menacing cybernetic helmet, glowing red battle marks, volumetric dark studio smoke" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvWp-yAV8ZJ7TGjgcInqFa99-i4_d32bWUDxIwIxKY095YoKk2sFPBWHuMgvhsjSpVGgX_A_BQYsI3zVSob73cXfHOB5LrFeH9R9Jf52WcOZTZzD4TEtcoy6fEomxtI9wpQCVTRXBU6Ebjm1UrRKVa9glDlHBQ6iz1SDB4ME0UUXjmhwo04GPWWYiYCFV_-ghuJz60OV2vclK0e4GsEtmd7bvSJGysMv6Zu5WS8s2b"/>
+<span class="material-symbols-outlined absolute -top-1 -right-1 text-[14px] text-primary-container bg-surface-container-lowest rounded-full">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">TITAN_SLAYER</span>
+<span class="text-on-surface-variant font-label-sm text-[10px]">[SYN]</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-[10px]">
+<span>342W - 28L</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary-fixed-dim">KD 4.82</span>
+</div>
+</div>
+</div>
+<!-- PTS & Badge -->
+<div class="flex flex-col items-end shrink-0">
+<span class="font-label-md text-label-md font-bold text-primary">39,410</span>
+<span class="bg-surface-container-highest text-secondary-fixed text-[9px] font-label-sm px-1.5 py-0.5 rounded uppercase mt-0.5">Grandmaster</span>
+</div>
+</div>
+<!-- Card #5: Grandmaster (REAPER_X) -->
+<div class="w-full bg-surface-container rounded-xl p-space-sm flex items-center justify-between gap-space-sm shadow-md transition-all active:bg-surface-container-high">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="flex flex-col items-center justify-center w-8 shrink-0">
+<span class="font-headline-sm text-[16px] font-bold text-on-surface">#5</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant flex items-center">
+            ▬ 0
+          </span>
+</div>
+<div class="relative shrink-0">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Cyberpunk elite pro gamer portrait, glowing cybernetic visor across eyes with code streaming, high collar tactical esports jersey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCNQDSkMfeJs68Weuu_nUSi2av4FzlRPDY21ddQnzFVH0DsuJ5lOsTVqAJIE8Uum6XVlXMfqYAeMHmWM7JITyh-B2kSbfDGMx4123XHJOxZmVbPPKEgiuUsj7BB9tiin0WyXqiLl7x1bJchPX8I3VlimjzTicJMtFpBW7MtCdsH6W9zgWpLTcRnbguB4zdxHgAn2ECyWQSZaHW9GSdewdSiM8mid3yUFIK992kkXZu"/>
+<span class="material-symbols-outlined absolute -top-1 -right-1 text-[14px] text-primary-container bg-surface-container-lowest rounded-full">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">REAPER_X</span>
+<span class="text-on-surface-variant font-label-sm text-[10px]">[VOID]</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-[10px]">
+<span>310W - 34L</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary-fixed-dim">KD 4.41</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<span class="font-label-md text-label-md font-bold text-primary">37,850</span>
+<span class="bg-surface-container-highest text-secondary-fixed text-[9px] font-label-sm px-1.5 py-0.5 rounded uppercase mt-0.5">Grandmaster</span>
+</div>
+</div>
+<!-- Card #6: Master (SOLARIS_7) -->
+<div class="w-full bg-surface-container rounded-xl p-space-sm flex items-center justify-between gap-space-sm shadow-md transition-all active:bg-surface-container-high">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="flex flex-col items-center justify-center w-8 shrink-0">
+<span class="font-headline-sm text-[16px] font-bold text-on-surface">#6</span>
+<span class="font-label-sm text-[10px] text-error flex items-center">
+            ▼ 1
+          </span>
+</div>
+<div class="relative shrink-0">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Female cybernetic esports athlete, sleek gold ear sensors and holographic interface, calm tactical demeanor, neon violet ambience" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK7fnIxUtcsPWGR05I0ui9_IiwXWthXDHdYLgFxUMHSIAtxY_Xu7y8RSY2E0UOcU4BItu26Cqbv4flhhQoHtLI2OqMh434oaxsz0Q8NnXNJE-JoEsJgMjSyEMVHqeHeEnTY8hFpmuFItIHmq2cAZoldJHYP_veE1lOfzJ_jjM_9ZSClLE5z1iEjAxcNDbKddTHHfRHNZ4EYihPGbOAli6LFLb7x3jRO5JthjxI3Dv5"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">SOLARIS_7</span>
+<span class="text-on-surface-variant font-label-sm text-[10px]">[AURA]</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-[10px]">
+<span>289W - 41L</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary-fixed-dim">KD 3.95</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<span class="font-label-md text-label-md font-bold text-primary">35,120</span>
+<span class="bg-surface-container-highest text-primary-fixed text-[9px] font-label-sm px-1.5 py-0.5 rounded uppercase mt-0.5">Master</span>
+</div>
+</div>
+<!-- Card #7: Master (CYPH3R) -->
+<div class="w-full bg-surface-container rounded-xl p-space-sm flex items-center justify-between gap-space-sm shadow-md transition-all active:bg-surface-container-high">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="flex flex-col items-center justify-center w-8 shrink-0">
+<span class="font-headline-sm text-[16px] font-bold text-on-surface">#7</span>
+<span class="font-label-sm text-[10px] text-primary flex items-center">
+            ▲ 4
+          </span>
+</div>
+<div class="relative shrink-0">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="High tech cyberpunk hooded assassin gamer avatar, neon cyan micro-circuit patterns over face, dark atmospheric glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwfWpRjCcM6BQG3vFRz-RBchLT7SM1gvCVt2GCiz9x2KWiFGLOThCI5YCE6EYuu3Kt3XwjlX1LlKREEVWw0kDt5ToUtocYQk-VOppOHTs-0VXQ1bwVWQCiPzA8p_PNqcreXFY4S03RU8RdgfDJIE9b0ECKTZZIhxxTFNrHrq_FdOx1_3j8G5iyjKNYYC0Bf6NkbdINbdtV1HLQHA-vrlVvchSFXkXl6Q_6EtD2SD72"/>
+<span class="material-symbols-outlined absolute -top-1 -right-1 text-[14px] text-primary-container bg-surface-container-lowest rounded-full">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">CYPH3R</span>
+<span class="text-on-surface-variant font-label-sm text-[10px]">[NEXUS]</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-[10px]">
+<span>264W - 38L</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary-fixed-dim">KD 4.12</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<span class="font-label-md text-label-md font-bold text-primary">33,980</span>
+<span class="bg-surface-container-highest text-primary-fixed text-[9px] font-label-sm px-1.5 py-0.5 rounded uppercase mt-0.5">Master</span>
+</div>
+</div>
+<!-- Card #8: Diamond (GLITCH_BOY) -->
+<div class="w-full bg-surface-container rounded-xl p-space-sm flex items-center justify-between gap-space-sm shadow-md transition-all active:bg-surface-container-high">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="flex flex-col items-center justify-center w-8 shrink-0">
+<span class="font-headline-sm text-[16px] font-bold text-on-surface">#8</span>
+<span class="font-label-sm text-[10px] text-error flex items-center">
+            ▼ 2
+          </span>
+</div>
+<div class="relative shrink-0">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Male pro gamer anime style cyber portrait, spiked hair dyed electric cyan, high tech neck augmentations, energetic neon backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHXVyMO4UPRUQWsD_nF4uMRU5tTIhBSBB0SmJOUJc0GtTCAs23atdesv8M3lf_deTaSWn76_YpoKYdd6G8mLjhL1Uzukpf_XVJUDU4Otp6wRa0NCgaKzXnXSRYmwPlxu2AFVGu1CggfvT-R3ykFKwGkpTC_Y_12WEe1G3mzyhiC4LD-dCXLCRebrV_M964R6kSaYEcRAoFJEWkH9iinSjwJMI0pZGGZaiZ_QH7dHRU"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">GLITCH_BOY</span>
+<span class="text-on-surface-variant font-label-sm text-[10px]">[SYN]</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-[10px]">
+<span>240W - 49L</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary-fixed-dim">KD 3.65</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<span class="font-label-md text-label-md font-bold text-primary">31,400</span>
+<span class="bg-surface-container-highest text-primary-fixed-dim text-[9px] font-label-sm px-1.5 py-0.5 rounded uppercase mt-0.5">Diamond</span>
+</div>
+</div>
+<!-- Card #9: Diamond (VORTEX_QUEEN) -->
+<div class="w-full bg-surface-container rounded-xl p-space-sm flex items-center justify-between gap-space-sm shadow-md transition-all active:bg-surface-container-high">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="flex flex-col items-center justify-center w-8 shrink-0">
+<span class="font-headline-sm text-[16px] font-bold text-on-surface">#9</span>
+<span class="font-label-sm text-[10px] text-primary flex items-center">
+            ▲ 1
+          </span>
+</div>
+<div class="relative shrink-0">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Cyberpunk female tournament contender portrait, neon pink braids and holographic chin tattoo, futuristic headphone setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAa1aB2xuHMKzKr-xNgN5yQtUPQ4i6Z3M5DBNuUJw9ePN3vPxUin3_THYFIY7tLO8eJ6fYCixlhZWMe_SGJqc8KdmEHz8wsw6NQsjayBlAXt7psIiylYJ36Xv3O_xXVCYoaV3szZ1yNX3SpWrWl15Mh1Dt-sc06WgHruHhS1VUy2k_c-yPKMo6BEGqpuOFquJlWwwswcdjxQxSW_hT5RZSYh5aIHcNSDd8PPzn5-Gh"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">VORTEX_Q</span>
+<span class="text-on-surface-variant font-label-sm text-[10px]">[VOID]</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-[10px]">
+<span>228W - 44L</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary-fixed-dim">KD 3.51</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<span class="font-label-md text-label-md font-bold text-primary">29,750</span>
+<span class="bg-surface-container-highest text-primary-fixed-dim text-[9px] font-label-sm px-1.5 py-0.5 rounded uppercase mt-0.5">Diamond</span>
+</div>
+</div>
+</div>
+<!-- Load More Button -->
+<button class="w-full py-3 bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md uppercase tracking-wider rounded-xl transition-colors flex items-center justify-center gap-2 shadow-sm active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[18px]">south</span>
+<span>Load Ranks #13 - #50</span>
+</button>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_-4px_28px_rgba(0,0,0,0.7)]" data-active-classes="text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.7)]"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-[20px]">sports_esports</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="games" href="#"><span class="material-symbols-outlined text-[20px]">stadia_controller</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Games</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="tournaments" href="#"><span class="material-symbols-outlined text-[20px]">emoji_events</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Arena</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[52px] h-12 transition-all text-primary-container drop-shadow-[0_0_10px_rgba(0,240,255,0.7)]" data-path="leaderboard" href="#"><span class="material-symbols-outlined text-[20px]">leaderboard</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Ranks</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">forum</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Social</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 text-on-surface-variant transition-all" data-path="profile" href="#"><span class="material-symbols-outlined text-[20px]">shield_person</span><span class="font-label-sm text-label-sm tracking-wider uppercase mt-0.5">Profile</span></a></div></nav></body></html>
